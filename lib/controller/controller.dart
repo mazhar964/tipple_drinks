@@ -81,6 +81,4 @@ await webViewController.loadRequest(Uri.parse(restoreUrl));
     }
   }
 
-  String _escapeForJs(String s) =>
-      s.replaceAll(r'\', r'\\').replaceAll("'", r"\'").replaceAll("\n", r'\n');
 }

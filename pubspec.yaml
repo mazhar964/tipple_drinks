@@ -17,6 +17,12 @@ dependencies:
   flutter_web_auth_2: ^4.1.0
   flutter_secure_storage: ^9.2.4
   url_launcher: ^6.3.2
+  fwfh_webview: ^0.15.6
+  flutter_widget_from_html_core: ^0.16.0
+  flutter_custom_tabs: ^2.4.0
+  app_links: ^6.4.1
+  crypto: ^3.0.3
+
   get: ^4.7.2
 dev_dependencies:
   flutter_test:
